@@ -1,43 +1,32 @@
 # Gerardo Fuentes
 
-Product-minded web developer focused on mobile-first websites, practical UX, light automation and AI-assisted workflows.
+**IT Support · Functional QA · AI-assisted automation**
 
-I build real projects to connect business needs with simple digital systems: clear landing pages, contact flows, lead capture, technical documentation and lightweight automations.
+Based in Alcalá de Henares, Madrid, Spain.
 
-## Current focus
+My background in telecommunications and hands-on computer troubleshooting informs how I approach technical support, web testing and automation. I focus on practical solutions, clear documentation and reproducible evidence.
 
-- Next.js, React and TypeScript
-- Mobile-first UX and technical SEO
-- Tailwind CSS and Vercel deployments
-- n8n, Google Sheets and lead workflows
-- AI-assisted development, documentation and lightweight automation
+## Technical focus
 
-## Featured projects
+- **IT support:** Windows troubleshooting, hardware, peripherals, networking fundamentals and Linux/WSL.
+- **Functional QA:** manual test cases, Playwright, defect reporting, regression checks and evidence capture.
+- **Automation:** n8n, Google Sheets, input validation and lead capture workflows.
+- **Web:** Next.js, React, TypeScript, Tailwind CSS and Vercel.
+- **Applied AI:** using AI to accelerate analysis, implementation and testing, with human review and independent verification.
 
-- **Gerardo Builds** — personal portfolio and living CV  
-  https://www.gerardobuilds.com
+## Portfolio & technical work
 
-- **Powered by IA** — digital services for local businesses  
-  https://www.poweredbyia.com
+| Project | Focus |
+| --- | --- |
+| [Gerardo Builds](https://www.gerardobuilds.com) | Portfolio, CV and technical case studies |
+| Solís QA (practice project) | Functional checkout testing, documented defects and retests |
+| Lead intake (practice project) | n8n workflow, structured inputs and validation |
+| [Powered by IA](https://www.poweredbyia.com) | Digital workflows and applied AI experiments |
+| [RYS Minimarket](https://www.rysminimarket.com) | Mobile-first product catalog |
 
-- **RYS Minimarket** — mobile-first product catalog for a local business  
-  https://www.rysminimarket.com
+I distinguish professional experience from personal projects and lab work. For AI-assisted projects, I review the outputs, validate evidence and document the decisions.
 
-## Contact
+## Connect
 
-- Portfolio: https://www.gerardobuilds.com
-- LinkedIn: https://www.linkedin.com/in/gerardo-fuentes-tech/
-<!--
-**jakkard01/jakkard01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Portfolio & CV](https://www.gerardobuilds.com)
+- [LinkedIn](https://www.linkedin.com/in/gerardo-fuentes-tech/)
